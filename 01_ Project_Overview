@@ -1,17 +1,17 @@
-### Project Overview
+Project Overview
 
-### Project Name
+Project Name
 LedgerAI
 
-### Project Focus
+Project Focus
 AI-Assisted Forensic Accounting & Procurement Analytics
 
-### Project Background
+Project Background
 LedgerAI is an educational forensic accounting project using real, anonymized procurement process data from the BPI Challenge 2019.
 
 The project examines purchasing activities and explores how data analytics can support procurement auditing, fraud-risk identification, and internal control evaluation.
 
-## Investigation Objectives
+Investigation Objectives
 - Understand the purchase-to-pay process.
 
 - Analyze purchasing and vendor activity.
@@ -26,7 +26,7 @@ The project examines purchasing activities and explores how data analytics can s
 
 - Present findings through an audit-style report and dashboard.
 
-### Tools
+Tools
 - Microsoft Excel
 
 - ChatGPT
@@ -35,5 +35,5 @@ The project examines purchasing activities and explores how data analytics can s
 
 - Microsoft Power BI
 
-### Project Status
+Project Status
 In development.
