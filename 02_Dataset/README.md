@@ -21,24 +21,32 @@ It contains 541,909 transaction-line records covering December 2010 through Dece
 
 - Attributes: 8
 
-## Data Categories
-- Purchasing documents
-- Purchase-order items
-- Vendor information
-- Company information
-- Goods receipt activities
-- Invoice-related activities
-- Transaction values
-- Event timestamps
+- Currency: British Pound Sterling (GBP)
 
-## Source Link
-ttps://data.4tu.nl/articles/_/12715853/1
+## Data Categories
+- Invoice numbers
+
+- Product codes
+
+- Product descriptions
+
+- Customer identification numbers
+
+- Transaction quantities
+
+- Unit prices
+
+- Invoice dates and timestamps
+
+- Customer countries
 
 
 ## Data Preparation
 The dataset will be reviewed, organized, and prepared for Excel analysis.
 
-A manageable sample will be selected for practical investigation.
+The original dataset will be preserved, and a separate working copy will be used for analysis.
 
 ## Important Note
 The dataset is anonymized. It does not include every underlying invoice, payment document, or approval record.
+
+The analysis will be limited to the transaction information available in the dataset.
