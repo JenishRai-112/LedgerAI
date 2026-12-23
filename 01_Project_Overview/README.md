@@ -3,7 +3,7 @@
 LedgerAI
 
 ## Focus
-AI-Assisted Forensic Accounting & Procurement Analytics
+AI-Assisted Forensic Accounting & Fraud Analysis
 
 ## Project Background
 LedgerAI is an educational forensic accounting project using real, anonymized procurement process data from the BPI Challenge 2019.
