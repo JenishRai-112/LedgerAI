@@ -2,30 +2,31 @@
 AI-Assisted Forensic Accounting &amp; Fraud Analytics Portfolio Project
 LedgerAI is a practical accounting analytics portfolio project exploring how artificial intelligence and data analysis can support forensic accounting, fraud-risk identification, and internal auditing.
 # Project Overview
-This project uses real, business-process data from BPI Challenge 2019.
+This project uses real, business-process data from the UCI Online Retail dataset, which represents a UK-based online retailer.
 
-The dataset records purchasing activities from an SAP enterprise resource planning (ERP) system at a multinational coatings and paints company.
-
-The objective is to examine procurement activities, identify unusual transaction patterns, evaluate potential internal control weaknesses, and communicate findings through an audit-style investigation.
+The objective is to demonstrate how accounting knowledge, Excel analytics, and AI tools can support forensic accounting and financial risk assessment.
 ## Dataset
 ### BPI Challenge 2019
 
-- Source: 4TU ResearchData
+- Source: UCI Machine Learning Repository — Online Retail
 
-- Data type: Anonymized purchase-to-pay process event log
+- Data type: Online Retail.xlsx
 
-- Business area: Procurement and purchasing
+- Business area: Retail sales and online transactions
 
-- Activities include purchase orders, goods receipts, invoice processing, and       payment-related events.
+- Dataset size: 541,909 transaction records
 
-Dataset: https://data.4tu.nl/articles/_/12715853/1
+- Time period: Dec 2010 - Dec 2011
+
+- Dataset include invoice numbers, products codes, quantities, invoice dates, unit prices, product codes, product descriptions, countries, and customer IDs     
+Dataset: https://archive.ics.uci.edu/dataset/352/online+retail
 ## Project Objectives
 
-- Understand real-world procurement and purchasing processes.
+- Understand real-world retail sales and transaction processes
 
-- Analyze purchase orders and vendor activity.
+- Analyze sales transactions and customer purchasing activity.
 
-- Identify unusual purchasing and invoice-processing patterns.
+- Identify unusual purchasing and transaction patterns.
 
 - Examine potential duplicate or irregular transactions where the available data    supports testing.
  
@@ -43,7 +44,7 @@ Dataset: https://data.4tu.nl/articles/_/12715853/1
 | Microsoft Excel | Data cleaning, XLOOKUP, VLOOKUP, PivotTables, and transaction analysis |
 | ChatGPT | AI-assisted investigation and interpretation |
 | GitHub | Project documentation and portfolio management |
-| Microsoft Power BI | Interactive procurement and risk analytics dashboard |
+| Microsoft Power BI | Interactive revenue and risk analytics dashboard |
 ## Project Modules
 
 1. Project Overview – Investigation background, objectives, and scope.
@@ -52,15 +53,15 @@ Dataset: https://data.4tu.nl/articles/_/12715853/1
 
 3. Excel Analysis – Data cleaning, XLOOKUP, VLOOKUP, PivotTables, and transaction    analysis.
 
-4. Procurement Analysis – Purchase orders and purchasing patterns.
+4. Revenue Analysis – Sales trends, customer activity, and transaction values.
 
-5. Transaction Risk Analysis – Unusual activity and potential anomalies.
+5. Transaction Risk Analysis – Unusual activity and potential irregulationbs
 
-6. Internal Controls – Control evaluation and audit testing.
+6. Internal Controls – Revenue-related control considerations and audit testing.
 
 7. AI-Assisted Investigation – AI-supported analysis and documentation.
 
-8. Dashboard – Interactive procurement and risk analytics.
+8. Dashboard – Interactive revenue and risk analytics.
 
 9. Final Report – Findings, limitations, and recommendations.
 ## Excel Analysis
@@ -72,19 +73,19 @@ The Excel component will focus on practical accounting and analytical skills:
 
 - VLOOKUP for traditional lookup and reference-table exercises.
 
-- PivotTables for summarizing vendor activity and procurement patterns.
+- PivotTables for summarizing sales, customer activity, and transaction patterns.
 
 - Conditional formatting for highlighting unusual transaction patterns.
 
 - COUNTIF and SUMIF for transaction analysis.
 
-- Sorting and filtering for investigating procurement records.
+- Sorting and filtering for investigating sales records, cancellations, and returns.
 ## Learning Goals
 - Develop practical forensic accounting skills.
 
 - Strengthen Excel and financial data analysis abilities.
 
-- Understand procurement and internal auditing procedures.
+- Understand retail revenue processes and internal auditing procedures.
 
 - Explore responsible applications of AI in accounting.
 # Important Disclaimer
