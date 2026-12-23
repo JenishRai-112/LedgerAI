@@ -1,20 +1,25 @@
 # Data Documentation
 
 ## Dataset Name
-BPI CHallenge 2019
+UCI Online Retail Dataset
 
 ## Source
-4TU.ResearchData
+UCI Machine Learning Repository
+Dataset Link: https://archive.ics.uci.edu/dataset/352/online+retail 
 
 ## Dataset Background
-The dataset contains anonymized purchase-to-pay process information from a multinational coatings and paints company.
+The dataset contains historical transaction records from an anonymized UK-based online retailer.
+
+It contains 541,909 transaction-line records covering December 2010 through December 2011.
 
 ## Dataset Information
-- 76,349 purchase documents
-- 251,734 purchase-order items
-- 1,595,923 recorded events
-- 42 activity types
-- 627 recorded users and resources
+- Original filename: Online Retail.xlsx
+
+- Format: Excel Workbook
+
+- Records: 541,909
+
+- Attributes: 8
 
 ## Data Categories
 - Purchasing documents
