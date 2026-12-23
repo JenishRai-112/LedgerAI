@@ -14,30 +14,19 @@ It contains 541,909 transaction-line records covering December 2010 through Dece
 
 ## Dataset Information
 - Original filename: Online Retail.xlsx
-
 - Format: Excel Workbook
-
 - Records: 541,909
-
 - Attributes: 8
-
 - Currency: British Pound Sterling (GBP)
 
 ## Data Categories
 - Invoice numbers
-
 - Product codes
-
 - Product descriptions
-
 - Customer identification numbers
-
 - Transaction quantities
-
 - Unit prices
-
 - Invoice dates and timestamps
-
 - Customer countries
 
 
