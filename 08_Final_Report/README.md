@@ -1,7 +1,7 @@
 # Final Investigation Report
 
 ## Objective
-Present the findings of the LedgerAI forensic accounting investigation.
+Present the findings of the LedgerAI forensic accounting and revenue-risk investigation using the UCI Online Retail dataset.
 
 ## Planned Report Sections
 
@@ -10,20 +10,21 @@ Present the findings of the LedgerAI forensic accounting investigation.
 3. Dataset Description
 4. Investigation Objectives
 5. Methodology
-6. Excel Analysis
-7. Procurement Risk Findings
-8. Internal Control Evaluation
-9. Recommendations
-10. Limitations
-11. Conclusion
-12. Dataset References
+6. Data Preparation
+7. Excel Analysis
+8. Fraud Risk Findings
+9. Internal Control Evaluation
+10. Recommendations
+11. Limitations
+12. Conclusion
+13. Dataset References
 
 ## Reporting Principles
 
 - Support findings with evidence.
-- Distinguish anomalies from confirmed fraud.
-- Explain analytical limitations.
-- Provide practical recommendations.
+- Distinguish unusual patterns from confirmed fraud.
+- Explain dataset and methodological limitations.
+- Provide practical accounting and internal control recommendations.
 
 ## Project Status
 Not started.
