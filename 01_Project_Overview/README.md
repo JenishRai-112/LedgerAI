@@ -13,27 +13,18 @@ The project examines purchasing activities and explores how data analytics can s
 ## Investigation Objectives
 
 - Understand the purchase-to-pay process.
-
 - Analyze purchasing and vendor activity.
-
 - Identify unusual transaction patterns.
-
 - Examine potential procurement control weaknesses.
-
 - Apply Excel analytical techniques.
-
 - Use AI to assist with investigation and interpretation.
-
 - Present findings through an audit-style report and dashboard.
 
 ## Tools
 
 - Microsoft Excel
-
 - ChatGPT
-
 - GitHub
-
 - Microsoft Power BI
 
 ## Project Status
